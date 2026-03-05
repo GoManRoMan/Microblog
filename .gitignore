@@ -1,0 +1,17 @@
+.idea/
+
+# Go build/test artifacts
+bin/
+dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+
+# Environment files
+.env
+.env.*
